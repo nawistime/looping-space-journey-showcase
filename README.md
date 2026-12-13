@@ -12,7 +12,7 @@ An interactive **3D scroll-driven space experience** where scrolling flies the c
 ## Showcase Media
 
 <!-- Replace with your screenshots or screen recording GIF -->
-*Screenshots and demo video coming soon.*
+(https://looping-space-journey.nawistime.workers.dev/)
 
 ---
 
